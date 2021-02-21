@@ -17,7 +17,7 @@ There are no rate limits of any nature in place. However, you will be graded on 
 #### The information that is stored in our servers is:
 - the API key that generated the request and relevant info attached to it (the requesting user's osu! username and user ID)
 - a timestamp generated at the moment the server receives the request
-- the ID of the user queried (valid or not)
+- the user ID that was queried (valid or not)
 - the cumulative amount of queries performed to date
 
 **All information stored will be destroyed after the contest is over**.
