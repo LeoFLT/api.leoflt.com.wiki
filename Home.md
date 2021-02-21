@@ -6,7 +6,7 @@
 
 ### Overview
 
-This API's main purpose is to mock the official [osu!api](https://github.com/ppy/osu-api/wiki/Home), for exclusive use in the [osu! Tournament Spreadsheeting Contest](link_contest). It has the exact same behavior as the osu!api (by design), so simulate as closely as possible how a spreadsheeter would interact with it.
+This API's main purpose is to mock the official [osu!api](https://github.com/ppy/osu-api/wiki/Home), for exclusive use in the [osu! Tournament Spreadsheeting Contest](link_contest). It has the exact same behavior as the osu!api (by design), to simulate how a spreadsheeter would interact with it as closely as possible.
 
 ### Terms of Use
 
