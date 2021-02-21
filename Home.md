@@ -12,7 +12,7 @@ This API's main purpose is to mock the official [osu!api](https://github.com/ppy
 
 To be used strictly in the [osu! Tournament Spreadsheeting Contest](link_contest).
 
-There are no rate limits set, by design. However, you will be graded on your ability to balance/throttle your requests in relation to the other competitors. All requests _will_ be logged, strictly for grading purposes.
+There are no rate limits of any nature in place. However, you will be graded on your ability to balance/throttle your requests in relation to the other competitors. All requests _will_ be logged, strictly for grading purposes.
 
 #### The information that is stored in our servers is:
 - the API key that generated the request and relevant info attached to it (the requesting user's osu! username and user ID)
