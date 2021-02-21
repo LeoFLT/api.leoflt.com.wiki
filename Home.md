@@ -33,7 +33,7 @@ Your API key is generated at the time of signup. You may consult your current ke
 Retrive information about a user.
 
 ###### URL
-    /api/get_user
+    /get_user
 ##### Parameters
 - `k` - API key **(required)**.
 - `u` - The user id to query **(required)**.
