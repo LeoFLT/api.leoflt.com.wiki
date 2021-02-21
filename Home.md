@@ -15,15 +15,15 @@ To be used strictly in the [osu! Tournament Spreadsheeting Contest](link_contest
 There are no rate limits set, by design. However, you will be graded on your ability to balance/throttle your requests in relation to the other competitors. All requests _will_ be logged, strictly for grading purposes.
 
 #### The information that is stored in our servers is:
-- the API key that generated the request and relevant info attached to it (your osu! username and user ID)
+- the API key that generated the request and relevant info attached to it (the requesting user's osu! username and user ID)
 - a timestamp generated at the moment the server receives the request
 - the ID of the user queried (valid or not)
-- the cumulative amount of queries performed
+- the cumulative amount of queries performed to date
 
-**All information will be removed from the servers after the contest is over**.
+**All information stored will be destroyed after the contest is over**.
 
 ### Requesting Access
-Your API key is generated at the time of signup. You may consult your current key at this [link](link_api)
+Your API key is generated at the time of signup. You may consult your current key at this [link](link_api).
 
 ## User
 
